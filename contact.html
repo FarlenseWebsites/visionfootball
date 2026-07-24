@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Vision Royal Rangers Football Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="page-contact">
+
+<!-- ── Football Cursor ── -->
+<div id="ball-cursor">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="ballGrad" cx="40%" cy="35%" r="60%">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="100%" stop-color="#d0d0d0"/>
+      </radialGradient>
+    </defs>
+    <circle cx="50" cy="50" r="47" fill="url(#ballGrad)" stroke="#333" stroke-width="2.5"/>
+    <polygon points="50,25 65,38 59,56 41,56 35,38" fill="#1a1a1a"/>
+    <polygon points="50,3 59,14 50,22 41,14" fill="#1a1a1a"/>
+    <polygon points="90,32 83,44 72,40 74,27" fill="#1a1a1a"/>
+    <polygon points="80,74 68,78 64,66 75,59" fill="#1a1a1a"/>
+    <polygon points="20,74 25,59 36,66 32,78" fill="#1a1a1a"/>
+    <polygon points="10,32 26,27 28,40 17,44" fill="#1a1a1a"/>
+    <line x1="50" y1="25" x2="50" y2="3" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="65" y1="38" x2="82" y2="30" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="59" y1="56" x2="74" y2="67" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="41" y1="56" x2="26" y2="67" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="35" y1="38" x2="18" y2="30" stroke="#1a1a1a" stroke-width="1.8"/>
+    <circle cx="50" cy="50" r="47" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  </svg>
+</div>
+
+<!-- ── Mobile Menu ── -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">&#x2715;</button>
+  <a href="about.html">About Us</a>
+  <a href="programs.html">Programs</a>
+  <a href="team.html">Our Team</a>
+  <a href="contact.html" style="color:var(--gold-light)">Contact</a>
+</div>
+
+<!-- ── Navbar ── -->
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="images/vision-royal-rangers-logo.webp" alt="Vision Royal Rangers Football Academy Logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── Hero ── -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="hero-tagline">
+      LET'S START THE
+      <span class="gold">CONVERSATION</span>
+    </h1>
+  </div>
+</section>
+
+<!-- ── Intro ── -->
+<div class="intro-section reveal">
+  <p>Whether you're a parent exploring the right program, a player looking to get started, or someone with a general question, we're here to help. Reach out to us and we'll guide you to the right next step.</p>
+</div>
+
+<!-- ── Contact Grid ── -->
+<section class="contact-section">
+
+  <!-- Inquiry Form -->
+  <div class="form-card reveal">
+    <h2>Inquiry Form</h2>
+    <form id="contactForm" onsubmit="submitForm(event)">
+      <div class="form-field">
+        <input type="text" name="name" placeholder="Name" required>
+      </div>
+      <div class="form-field">
+        <input type="email" name="email" placeholder="Email" required>
+      </div>
+      <div class="form-field">
+        <input type="tel" name="phone" placeholder="Phone">
+      </div>
+      <div class="form-field">
+        <textarea name="message" placeholder="Write Message..."></textarea>
+      </div>
+      <button type="submit" class="submit-btn" id="submitBtn">Submit</button>
+      <div class="form-success" id="formSuccess">&#10003; Thank you! We'll get back to you soon.</div>
+    </form>
+  </div>
+
+  <!-- Contact Details -->
+  <div class="contact-details reveal">
+    <h3>Contact Details</h3>
+
+    <div class="contact-item">
+      <div class="contact-icon">
+        <img src="images/instagram.jpg" alt="Instagram">
+      </div>
+      <div class="contact-info">
+        <span class="label">Instagram link and Gallery</span>
+        <a href="https://www.instagram.com/vision_royalrangers/" target="_blank" rel="noopener">@visionroyalrangers</a>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <div class="contact-icon">
+        <img src="images/email.jpg" alt="Email">
+      </div>
+      <div class="contact-info">
+        <span class="label">E-Mail</span>
+        <a href="mailto:info@visionfootball.in">info@visionfootball.in</a>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <div class="contact-icon">
+        <img src="images/phone.jpg" alt="Phone">
+      </div>
+      <div class="contact-info">
+        <span class="label">Phone</span>
+        <a href="tel:+919958666275">+91 99586 66275</a>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <div class="contact-icon">
+        <img src="images/address.jpg" alt="Address">
+      </div>
+      <div class="contact-info">
+        <span class="label">Address</span>
+        <p>Gamesforest, Baliawas, Gurugram,<br>Haryana 122011</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ── Centre Locator Section ── -->
+<section class="centre-locator reveal">
+  <div class="locator-inner">
+
+    <!-- Left: Map image with pin -->
+    <div class="locator-map">
+      <div class="map-img-wrapper">
+        <canvas id="mapCanvas" class="locator-map-img" style="width:100%;height:100%;"></canvas>
+        <!-- Pin card over map -->
+        <a href="https://maps.app.goo.gl/zQKse1fBTp7UMnFZA" target="_blank" rel="noopener" class="map-overlay-pin">
+          <div class="overlay-pin-header">
+            <span class="overlay-pin-title">Gamesforest</span>
+            <svg class="overlay-pin-ico" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="white"/>
+            </svg>
+          </div>
+          <p class="overlay-pin-addr">Baliawas, Gurugram,<br>Haryana 122011</p>
+          <span class="overlay-pin-cta">Get Directions &rarr;</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Text content -->
+    <div class="locator-content">
+      <p class="locator-label">Centre Locator</p>
+      <h2 class="locator-heading">Find a Training Centre Near You</h2>
+      <p class="locator-desc">Use our Centre Locator to find the nearest football training location in your area and view available programs to choose the option that works best for you or your child.</p>
+      <a href="https://maps.app.goo.gl/zQKse1fBTp7UMnFZA" target="_blank" rel="noopener" class="locator-btn">Find a Centre</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/vision-royal-rangers-logo.webp" alt="Vision Royal Rangers Logo">
+      <p>A coach-led initiative dedicated to nurturing India's next generation of footballing talent through structured programs and holistic development.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Programs</h4>
+      <ul>
+        <li><a href="programs.html">Recreational Program</a></li>
+        <li><a href="programs.html">1-1 Training</a></li>
+        <li><a href="programs.html">Academy Training</a></li>
+        <li><a href="programs.html">Girls Elite Team</a></li>
+        <li><a href="programs.html">International Immersion</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Club</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="about.html#achievements">Achievements</a></li>
+        <li><a href="team.html">Our Coaches</a></li>
+        <li><a href="contact.html">Find a Centre</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://www.instagram.com/vision_royalrangers/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@visionroyalrangers" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.facebook.com/p/Vision-Football-100086558167081/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="footer-divider">
+  <div class="footer-bottom">
+    <p>&copy; 2025 Vision Royal Rangers Football Academy. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

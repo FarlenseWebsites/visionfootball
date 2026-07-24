@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programs | Vision Royal Rangers Football Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="page-programs">
+
+<div id="ball-cursor">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <defs><radialGradient id="bg" cx="40%" cy="35%" r="60%"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#d0d0d0"/></radialGradient></defs>
+    <circle cx="50" cy="50" r="47" fill="url(#bg)" stroke="#333" stroke-width="2.5"/>
+    <polygon points="50,25 65,38 59,56 41,56 35,38" fill="#1a1a1a"/>
+    <polygon points="50,3 59,14 50,22 41,14" fill="#1a1a1a"/>
+    <polygon points="90,32 83,44 72,40 74,27" fill="#1a1a1a"/>
+    <polygon points="80,74 68,78 64,66 75,59" fill="#1a1a1a"/>
+    <polygon points="20,74 25,59 36,66 32,78" fill="#1a1a1a"/>
+    <polygon points="10,32 26,27 28,40 17,44" fill="#1a1a1a"/>
+    <line x1="50" y1="25" x2="50" y2="3" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="65" y1="38" x2="82" y2="30" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="59" y1="56" x2="74" y2="67" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="41" y1="56" x2="26" y2="67" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="35" y1="38" x2="18" y2="30" stroke="#1a1a1a" stroke-width="1.8"/>
+  </svg>
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">&#x2715;</button>
+  <a href="about.html">About Us</a>
+  <a href="programs.html" style="color:var(--gold-light)">Programs</a>
+  <a href="team.html">Our Team</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="images/vision-royal-rangers-logo.webp" alt="Vision Royal Rangers"></a>
+    <ul class="nav-links">
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="programs.html" style="color:var(--gold-light);text-decoration:underline;">Programs</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="images/programs-2.jpg" alt="Programs" class="hero-img">
+  <div class="hero-gradient"></div>
+  <div class="hero-content">
+    <h1 class="hero-tagline">
+      DIFFERENT PLAYERS.<br>
+      DIFFERENT NEEDS.<br>
+      <span class="gold">ONE CLEAR APPROACH.</span>
+    </h1>
+    <div class="hero-sub-wrap">
+      <p class="hero-sub">Not every player starts at the same level—and they shouldn't train the same way. Our programs are designed to meet players where they are today, challenge them appropriately, and help them move forward with clarity and confidence.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section class="overview-section">
+  <!-- Left: diagonal red + boy -->
+  <div class="overview-left">
+    <img src="images/player.webp" alt="Player" class="overview-boy">
+  </div>
+  <!-- Right: content -->
+  <div class="overview-right reveal">
+    <span class="section-label">Overview</span>
+    <h2 class="overview-heading">Programs Designed for Every Stage of Learning</h2>
+    <p class="overview-text">We offer age-specific programs that focus on learning, progression, and enjoyment of the game. Each stage builds on the previous one, helping players grow at a natural and sustainable pace.</p>
+    <div class="program-list">
+      <div class="program-row">
+        <div class="program-icon"><img src="images/grassroots.webp" alt="Grassroots"></div>
+        <div class="program-info">
+          <div class="program-name">Grassroots Program</div>
+          <div class="program-age">(Age 5-9)</div>
+        </div>
+      </div>
+      <div class="program-row">
+        <div class="program-icon"><img src="images/youth.webp" alt="Youth"></div>
+        <div class="program-info">
+          <div class="program-name">Youth Development Program</div>
+          <div class="program-age">(Age 9-14)</div>
+        </div>
+      </div>
+      <div class="program-row">
+        <div class="program-icon"><img src="images/elite.webp" alt="Elite"></div>
+        <div class="program-info">
+          <div class="program-name">Elite Teams</div>
+          <div class="program-age">Age 12-17</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT PLAYERS LEARN -->
+<section class="learn-section">
+  <div class="container">
+    <div class="learn-header reveal">
+      <div>
+        <span class="learn-label">A structured pathway</span>
+        <h2 class="learn-heading">What Players Learn at Each Stage</h2>
+      </div>
+      <p class="learn-desc">Each program is designed with a specific age group and learning focus in mind. Below is a brief summary of what players can expect at every stage, from early introduction to advanced competitive training.</p>
+    </div>
+    <div class="stage-cards reveal">
+      <div class="stage-card">
+        <div class="stage-icon"><img src="images/grassroots.webp" alt="Grassroots"></div>
+        <div class="stage-name">Grassroots Program</div>
+        <p class="stage-desc">Fun, engagement, and learning the fundamental skills of football in a positive, non-competitive environment.</p>
+      </div>
+      <div class="stage-card">
+        <div class="stage-icon"><img src="images/youth.webp" alt="Youth"></div>
+        <div class="stage-name">Youth Development Program</div>
+        <p class="stage-desc">Structured training, positional play, physical conditioning, and introduction to competitive matches.</p>
+      </div>
+      <div class="stage-card">
+        <div class="stage-icon"><img src="images/elite.webp" alt="Elite"></div>
+        <div class="stage-name">Elite Teams</div>
+        <p class="stage-desc">High-performance training, advanced tactical strategies, video analysis, and participation in top-tier leagues and tournaments.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section class="gallery-section">
+  <div class="container">
+    <h2 class="gallery-heading reveal">Photo Gallery</h2>
+  </div>
+  <div class="gallery-stage reveal">
+    <div class="gallery-cards" id="galleryCards">
+      <div class="gallery-card" data-pos="0"><img src="images/gallery-1.jpg" alt="Gallery 1"></div>
+      <div class="gallery-card" data-pos="1"><img src="images/gallery-2.jpg" alt="Gallery 2"></div>
+      <div class="gallery-card" data-pos="2"><img src="images/gallery-3.jpg" alt="Gallery 3"></div>
+      <div class="gallery-card" data-pos="3"><img src="images/gallery-4.jpg" alt="Gallery 4"></div>
+      <div class="gallery-card" data-pos="4"><img src="images/gallery-5.jpg" alt="Gallery 5"></div>
+    </div>
+  </div>
+  <div class="gallery-arrows">
+    <button class="gallery-arrow" id="galPrev" onclick="gallerySlide(-1)">&#8592;</button>
+    <button class="gallery-arrow active" id="galNext" onclick="gallerySlide(1)">&#8594;</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/vision-royal-rangers-logo.webp" alt="Vision Royal Rangers Logo">
+      <p>A coach-led initiative dedicated to nurturing India's next generation of footballing talent through structured programs and holistic development.</p>
+    </div>
+    <div class="footer-col"><h4>Programs</h4><ul>
+      <li><a href="programs.html">Recreational Program</a></li>
+      <li><a href="programs.html">1-1 Training</a></li>
+      <li><a href="programs.html">Academy Training</a></li>
+      <li><a href="programs.html">Girls Elite Team</a></li>
+      <li><a href="programs.html">International Immersion</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Club</h4><ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="about.html#achievements">Achievements</a></li>
+      <li><a href="team.html">Our Coaches</a></li>
+      <li><a href="contact.html">Find a Centre</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Connect</h4><ul>
+      <li><a href="https://www.instagram.com/vision_royalrangers/" target="_blank">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@visionroyalrangers" target="_blank">YouTube</a></li>
+      <li><a href="https://www.facebook.com/p/Vision-Football-100086558167081/" target="_blank">Facebook</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul></div>
+  </div>
+  <hr class="footer-hr">
+  <div class="footer-bottom"><p>&copy; 2025 Vision Royal Rangers Football Academy. All Rights Reserved.</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

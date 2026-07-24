@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Vision Royal Rangers Football Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="page-about">
+
+<div id="ball-cursor">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <defs><radialGradient id="bg" cx="40%" cy="35%" r="60%"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#d0d0d0"/></radialGradient></defs>
+    <circle cx="50" cy="50" r="47" fill="url(#bg)" stroke="#333" stroke-width="2.5"/>
+    <polygon points="50,25 65,38 59,56 41,56 35,38" fill="#1a1a1a"/>
+    <polygon points="50,3 59,14 50,22 41,14" fill="#1a1a1a"/>
+    <polygon points="90,32 83,44 72,40 74,27" fill="#1a1a1a"/>
+    <polygon points="80,74 68,78 64,66 75,59" fill="#1a1a1a"/>
+    <polygon points="20,74 25,59 36,66 32,78" fill="#1a1a1a"/>
+    <polygon points="10,32 26,27 28,40 17,44" fill="#1a1a1a"/>
+    <line x1="50" y1="25" x2="50" y2="3" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="65" y1="38" x2="82" y2="30" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="59" y1="56" x2="74" y2="67" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="41" y1="56" x2="26" y2="67" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="35" y1="38" x2="18" y2="30" stroke="#1a1a1a" stroke-width="1.8"/>
+  </svg>
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">&#x2715;</button>
+  <a href="about.html" style="color:var(--gold-light)">About Us</a>
+  <a href="programs.html">Programs</a>
+  <a href="team.html">Our Team</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="images/vision-royal-rangers-logo.webp" alt="Vision Royal Rangers Logo"></a>
+    <ul class="nav-links">
+      <li><a href="about.html" style="color:var(--gold-light)">About Us</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="images/hero.jpg" alt="Hero" class="hero-img">
+  <div class="hero-gradient"></div>
+  <div class="hero-content">
+    <h1 class="hero-tagline">EVERY PLAYER HAS <span class="gold">POTENTIAL.</span><br>WE HELP <span class="gold">UNLOCK IT.</span></h1>
+    <div class="hero-sub-wrap">
+      <p class="hero-sub">At Vision Football, we believe true development goes beyond technical skill. Our programs are designed by experienced coaches to nurture intelligent, confident players through holistic training that combines football education, mental conditioning, and competitive exposure.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION + PILLARS — one unified gradient bg -->
+<div class="mission-pillars-wrap">
+  <div class="container">
+
+    <!-- Mission grid -->
+    <div class="mission-grid reveal">
+
+      <!-- LEFT: Since tag + image + two cards -->
+      <div class="mission-left">
+        <div style="position:relative;">
+          <!-- Since 2010 tag overlaid inside image top-left -->
+          <div class="since-wrap">
+            <span class="since-year">2010</span>
+            <span class="since-text">Since</span>
+          </div>
+          <img src="images/team.jpg" alt="Team" class="mission-img">
+        </div>
+        <!-- Cards row below image, slightly overlapping right -->
+        <div class="mission-cards-row">
+          <div class="mission-card">Our coaching staff has developed the entire curriculum keeping the above objective in mind.</div>
+          <div class="mission-card">We strive to give players maximum match and tournament exposure.</div>
+        </div>
+      </div>
+
+      <!-- RIGHT: label + heading + text -->
+      <div class="mission-right">
+        <span class="section-label">Our Mission</span>
+        <h2 class="mission-heading">Developing Champions in Football and in Life</h2>
+        <p class="mission-text">Vision Football is a coach-led initiative. Our objective is to develop players through guided self-discovery, enabling them to think and play for themselves with a cerebral approach to the game.</p>
+      </div>
+
+    </div>
+
+    <!-- PILLARS -->
+    <div class="pillars-grid reveal">
+      <div class="pillar-card">The holistic program focuses on fitness, skills, mental conditioning and&nbsp;match practice.</div>
+      <div class="pillar-card">We emphasize age-appropriate training methodologies to ensure safe, effective, and sustainable player development.</div>
+      <div class="pillar-card">Our programs are designed to build discipline, teamwork, and leadership both on and off the field.</div>
+      <div class="pillar-card">We create structured development pathways that support players as they progress from grassroots to advanced levels of football.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FACILITIES -->
+<section class="facilities-section">
+  <div class="container">
+    <span class="fac-label reveal">Facilities</span>
+    <h2 class="fac-heading reveal">Our state-of-the-art facilities provide the perfect environment for player development</h2>
+    <p class="fac-sub reveal">From perfectly maintained pitches to modern fitness equipment, we ensure our athletes have everything they need to perform at their best.</p>
+    <div class="fac-grid reveal">
+      <div class="fac-card">
+        <img src="images/purpose-built-training-spaces.jpg" alt="Purpose-Built Training Spaces">
+        <div class="fac-overlay"></div>
+        <div class="fac-badge"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/><path d="M12 7l1.5 4.5H18l-3.75 2.73 1.43 4.27L12 15.77l-3.68 2.73 1.43-4.27L6 10.5h4.5L12 7z" fill="white"/></svg></div>
+        <div class="fac-text"><div class="fac-title">Purpose-Built Training Spaces</div><div class="fac-desc">Our facilities are designed to support focused learning and meaningful development.</div></div>
+      </div>
+      <div class="fac-card">
+        <img src="images/where-learning-meets-performance.jpg" alt="Where Learning Meets Performance">
+        <div class="fac-overlay"></div>
+        <div class="fac-badge"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/><path d="M12 7l1.5 4.5H18l-3.75 2.73 1.43 4.27L12 15.77l-3.68 2.73 1.43-4.27L6 10.5h4.5L12 7z" fill="white"/></svg></div>
+        <div class="fac-text"><div class="fac-title">Where Learning Meets Performance</div><div class="fac-desc">Every session is crafted to blend tactical knowledge with physical performance for complete player growth.</div></div>
+      </div>
+      <div class="fac-card">
+        <img src="images/built-for-every-stage-of-growth.jpg" alt="Built for Every Stage of Growth">
+        <div class="fac-overlay"></div>
+        <div class="fac-badge"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/><path d="M12 7l1.5 4.5H18l-3.75 2.73 1.43 4.27L12 15.77l-3.68 2.73 1.43-4.27L6 10.5h4.5L12 7z" fill="white"/></svg></div>
+        <div class="fac-text"><div class="fac-title">Built for Every Stage of Growth</div><div class="fac-desc">From beginners to advanced players, our facilities adapt to support development at every level.</div></div>
+      </div>
+      <div class="fac-card">
+        <img src="images/designed-for-focused-training.jpg" alt="Designed for Focused Training">
+        <div class="fac-overlay"></div>
+        <div class="fac-badge"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/><path d="M12 7l1.5 4.5H18l-3.75 2.73 1.43 4.27L12 15.77l-3.68 2.73 1.43-4.27L6 10.5h4.5L12 7z" fill="white"/></svg></div>
+        <div class="fac-text"><div class="fac-title">Designed for Focused Training</div><div class="fac-desc">Distraction-free environments with professional equipment to help players train with intensity and purpose.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING CENTRES -->
+<section class="centres-section">
+  <div class="container">
+    <div class="centres-grid reveal">
+      <div class="centres-left">
+        <span class="centres-label">CENTERS</span>
+        <h2 class="centres-heading">Training Centres Built for Consistent Player Development</h2>
+      </div>
+      <div class="centres-coach-col">
+        <img src="images/coach.webp" alt="Coach" class="centres-coach">
+      </div>
+      <div class="centres-right">
+        <p class="centres-right-text">We operate multiple training centres designed to deliver a consistent, high-quality coaching experience. Each location follows a unified training philosophy, ensuring players receive structured guidance, professional support, and the right environment to grow no matter where they train.</p>
+        <a href="contact.html" class="centres-btn">Find a Centre Near You</a>
+      </div>
+    </div>
+  </div>
+  <div class="centre-locs-strip">
+    <div class="container">
+      <div class="centre-locs reveal">
+        <div><div class="centre-loc-name">Gamesforest</div><div class="centre-loc-addr">Baliawas,<br>Gurugram,<br>Haryana 122011</div></div>
+        <div><div class="centre-loc-name">The BallPark</div><div class="centre-loc-addr">Carterpuri Marg, Palam<br>Vihar Extension, Gurugram,<br>Haryana 122017</div></div>
+        <div><div class="centre-loc-name">Jesus and Mary College</div><div class="centre-loc-addr">San Martin Marg, Bapu dham,<br>Chanakyapuri, New Delhi 110021</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-section">
+  <div class="container">
+    <div class="video-wrap reveal" onclick="window.open('https://www.youtube.com/@visionroyalrangers','_blank')">
+      <img src="images/training-video.jpg" alt="Training Video">
+    </div>
+  </div>
+</section>
+
+<!-- EXCELLENCE -->
+<section class="excellence-section">
+  <div class="container">
+    <div class="excellence-grid reveal">
+      <img src="images/centres-of-excellence.jpg" alt="Centres of Excellence" class="excellence-img">
+      <div>
+        <span class="excellence-label">Centres of Excellence</span>
+        <h2 class="excellence-heading">High-Performance Environments for Serious Player Development</h2>
+        <p class="excellence-text">Our Centres of Excellence are designed to support long-term player growth through focused training, structured routines, and professional oversight. These environments combine football education, physical development, and mental conditioning — creating the right foundation for players who aspire to perform at the highest levels.</p>
+        <a href="contact.html" class="excellence-btn">Explore Our Centres</a>
+      </div>
+    </div>
+  </div>
+  <div class="exc-strip">
+    <div class="container">
+    <div class="exc-cards">
+      <div class="exc-card"><div class="exc-card-name">Gamesforest</div><div class="exc-card-desc">A state of the heart facility in Gurgaon offering grassroots, high performance football coaching around the clock.</div></div>
+      <div class="exc-card"><div class="exc-card-name">Utkarsh in Khunti, Jharkhand</div><div class="exc-card-desc">A 120-student capacity facility with a full-service hostel, offering high-performance training in Football, Hockey, and Athletics.</div></div>
+      <div class="exc-card"><div class="exc-card-name">Kaimri Football Club</div><div class="exc-card-desc">A historic 40-year-old academy with approximately 100 young players, now proudly supported by Vision Football and Roots Foundation.</div></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/vision-royal-rangers-logo.webp" alt="Vision Royal Rangers Logo">
+      <p>A coach-led initiative dedicated to nurturing India's next generation of footballing talent through structured programs and holistic development.</p>
+    </div>
+    <div class="footer-col"><h4>Programs</h4><ul>
+      <li><a href="programs.html">Recreational Program</a></li>
+      <li><a href="programs.html">1-1 Training</a></li>
+      <li><a href="programs.html">Academy Training</a></li>
+      <li><a href="programs.html">Girls Elite Team</a></li>
+      <li><a href="programs.html">International Immersion</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Club</h4><ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="about.html#achievements">Achievements</a></li>
+      <li><a href="team.html">Our Coaches</a></li>
+      <li><a href="contact.html">Find a Centre</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Connect</h4><ul>
+      <li><a href="https://www.instagram.com/vision_royalrangers/" target="_blank">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@visionroyalrangers" target="_blank">YouTube</a></li>
+      <li><a href="https://www.facebook.com/p/Vision-Football-100086558167081/" target="_blank">Facebook</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul></div>
+  </div>
+  <hr class="footer-hr">
+  <div class="footer-bottom"><p>&copy; 2025 Vision Royal Rangers Football Academy. All Rights Reserved.</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
