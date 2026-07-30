@@ -9,6 +9,25 @@
 </head>
 <body class="page-index">
 
+<div id="ball-cursor">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <defs><radialGradient id="bg" cx="40%" cy="35%" r="60%"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#d0d0d0"/></radialGradient></defs>
+    <circle cx="50" cy="50" r="47" fill="url(#bg)" stroke="#333" stroke-width="2.5"/>
+    <polygon points="50,25 65,38 59,56 41,56 35,38" fill="#1a1a1a"/>
+    <polygon points="50,3 59,14 50,22 41,14" fill="#1a1a1a"/>
+    <polygon points="90,32 83,44 72,40 74,27" fill="#1a1a1a"/>
+    <polygon points="80,74 68,78 64,66 75,59" fill="#1a1a1a"/>
+    <polygon points="20,74 25,59 36,66 32,78" fill="#1a1a1a"/>
+    <polygon points="10,32 26,27 28,40 17,44" fill="#1a1a1a"/>
+    <line x1="50" y1="25" x2="50" y2="3" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="65" y1="38" x2="82" y2="30" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="59" y1="56" x2="74" y2="67" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="41" y1="56" x2="26" y2="67" stroke="#1a1a1a" stroke-width="1.8"/>
+    <line x1="35" y1="38" x2="18" y2="30" stroke="#1a1a1a" stroke-width="1.8"/>
+  </svg>
+</div>
+
+
 
 <!-- NAV -->
 <nav>
@@ -26,12 +45,12 @@
   <img class="hero-bg" id="hero-bg" alt="Hero"/>
   <div class="hero-overlay"></div>
   <div class="hero-heading">
-    <h1>A COACH LED INITIATIVE TO <span class="gold">NURTURING INDIA'S NEXT GENERATION</span> OF FOOTBALLING TALENT</h1>
+    <h1>A COACH-LED INITIATIVE TO <span class="gold">NURTURE INDIA'S NEXT GENERATION</span> OF FOOTBALLING TALENT</h1>
   </div>
   <div class="hero-bottom">
     <div class="hero-left-box">
       <div class="ball-wrap"><img id="ball-icon" alt="⚽"/></div>
-      <p>Focusing on the holistic development of our players, building character and skill both on and off the pitch.</p>
+      <p>We Focus on the holistic development of our players, building character and skill both on and off the pitch.</p>
     </div>
     <div class="hero-arrow-mid"><img id="hero-arrow" alt=""/></div>
     <a href="https://maps.app.goo.gl/JQdBxzJ27foPKhsU7" target="_blank" rel="noopener" class="hero-right-box">
@@ -46,8 +65,8 @@
 <div class="stats-bar">
   <div class="stat-item"><img id="s1" alt=""/><span class="stat-label">Multiple centres</span></div>
   <div class="stat-item"><img id="s2" alt=""/><span class="stat-label">Structured Programs</span></div>
-  <div class="stat-item"><img id="s3" alt=""/><span class="stat-label">Modern Facilities</span></div>
-  <div class="stat-item"><img id="s4" alt=""/><span class="stat-label">Clear pathways</span></div>
+  <div class="stat-item"><img id="s3" alt=""/><span class="stat-label">State-of-the-Art Facilities</span></div>
+  <div class="stat-item"><img id="s4" alt=""/><span class="stat-label">Clear progressive Roadmap</span></div>
 </div>
 
 <!-- WHY CHOOSE US -->
@@ -308,7 +327,6 @@ potential.</p>
   <div class="locator-content">
     <div class="sec-tag">Centre Locator</div>
     <h2 class="sec-title">Find a Training Centre Near You</h2>
-    <p class="sec-sub">Use our Centre Locator to find the nearest football training location in your area and view available programs to choose the option that works best for you or your child.</p>
     <a href="https://maps.app.goo.gl/JQdBxzJ27foPKhsU7" target="_blank" rel="noopener" class="btn-white">Find a Centre</a>
   </div>
 </div>
@@ -324,7 +342,7 @@ potential.</p>
     <div class="footer-col"><h5>Club</h5><a href="#">About Us</a><a href="#">Achievements</a><a href="#">Our Coaches</a><a href="#">Find a Centre</a></div>
     <div class="footer-col"><h5>Connect</h5><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Facebook</a><a href="#">Contact Us</a></div>
   </div>
-  <div class="footer-btm">© 2025 Vision Football. All rights reserved.</div>
+  <div class="footer-btm">&copy; <span id="current-year"></span> Vision Football. All rights reserved.</div>
 </footer>
 
 <script src="js/main.js"></script>

@@ -6,11 +6,12 @@
 if (document.body.classList.contains('page-index')) {
 (function() {
 document.addEventListener("DOMContentLoaded",function(){
-  document.getElementById("nav-logo").src = "images/logo.png";
-  document.getElementById("footer-logo").src = "images/logo.png";
+  document.getElementById("nav-logo").src = "images/vision-royal-rangers-logo.webp";
+  document.getElementById("footer-logo").src = "images/vision-royal-rangers-logo.webp";
   document.getElementById("hero-bg").src = "images/banner-new.jpg";
   document.getElementById("hero-arrow").src = "images/arrow.webp";
   document.getElementById("ball-icon").src = "images/holistic.webp";
+  document.getElementById("current-year").textContent = new Date().getFullYear();
   document.getElementById("s1").src = "images/multi-centres.webp";
   document.getElementById("s2").src = "images/struct-prog.webp";
   document.getElementById("s3").src = "images/modern-fac.webp";
@@ -406,3 +407,32 @@ if (document.body.classList.contains('page-team')) {
   window.toggleMenu = toggleMenu;
 })();
 }
+
+
+// Football Cursor
+const cursor = document.getElementById("ball-cursor");
+
+let mx = -200,
+    my = -200,
+    cx = -200,
+    cy = -200;
+
+document.addEventListener("mousemove", (e) => {
+    mx = e.clientX;
+    my = e.clientY;
+});
+
+document.addEventListener("mouseleave", () => {
+    mx = -200;
+    my = -200;
+});
+
+(function loop() {
+    cx += (mx - cx) * 0.16;
+    cy += (my - cy) * 0.16;
+
+    cursor.style.left = cx + "px";
+    cursor.style.top = cy + "px";
+
+    requestAnimationFrame(loop);
+})();
